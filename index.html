@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Novels — オリジナル異世界小説 ＆ 物語分析ライブラリ</title>
+<style>
+  :root {
+    --bg: #0f172a;
+    --surface: #1e293b;
+    --surface-hover: #263449;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --border: #334155;
+    --accent1: #f59e0b;
+    --accent2: #38bdf8;
+    --accent3: #34d399;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(circle at top right, #1e293b 0%, #0f172a 60%);
+    color: var(--text);
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "IPAexGothic", system-ui, sans-serif;
+    line-height: 1.65;
+  }
+  header {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 56px 24px 28px;
+    text-align: center;
+  }
+  .eyebrow {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: var(--accent2);
+    background: rgba(56, 189, 248, 0.12);
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    padding: 4px 14px;
+    border-radius: 999px;
+    margin-bottom: 14px;
+  }
+  header h1 {
+    margin: 0 0 10px 0;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", serif;
+    letter-spacing: 0.04em;
+  }
+  header p {
+    margin: 0 auto;
+    max-width: 620px;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  main {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 20px 24px 72px;
+  }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 22px;
+  }
+  .card {
+    display: flex;
+    flex-direction: column;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 26px 24px 24px;
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.2s, border-color 0.2s, background 0.2s, box-shadow 0.2s;
+    position: relative;
+    overflow: hidden;
+  }
+  .card::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 4px;
+    background: var(--card-accent, var(--accent2));
+  }
+  .card:hover {
+    transform: translateY(-4px);
+    background: var(--surface-hover);
+    border-color: var(--card-accent, var(--accent2));
+    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.28);
+  }
+  .tag-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+  .tag {
+    font-size: 0.74rem;
+    font-weight: 700;
+    padding: 2px 9px;
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.07);
+    color: #cbd5e1;
+  }
+  .card h2 {
+    margin: 0 0 8px 0;
+    font-size: 1.24rem;
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", serif;
+    line-height: 1.45;
+  }
+  .card .sub {
+    font-size: 0.82rem;
+    color: var(--card-accent, var(--accent2));
+    font-weight: 600;
+    margin-bottom: 12px;
+  }
+  .card p {
+    margin: 0 0 18px 0;
+    font-size: 0.88rem;
+    color: var(--muted);
+    flex: 1;
+  }
+  .card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+    font-size: 0.82rem;
+  }
+  .meta { color: var(--muted); }
+  .cta {
+    font-weight: 700;
+    color: var(--card-accent, var(--accent2));
+  }
+  footer {
+    text-align: center;
+    padding: 20px;
+    color: var(--muted);
+    font-size: 0.8rem;
+    border-top: 1px solid rgba(51, 65, 85, 0.5);
+  }
+</style>
+</head>
+<body>
+<header>
+  <span class="eyebrow">MY-NOVEL LIBRARY</span>
+  <h1>オリジナル小説 ＆ 物語分析ライブラリ</h1>
+  <p>人気Web小説10作品の計算物語学（オントロジー・感情アーク・キャラクター分析）から設計・執筆した長編小説と、分析ダッシュボードをまとめたポータルです。</p>
+</header>
+
+<main>
+  <div class="cards">
+    <a class="card" href="./muzusuke/" style="--card-accent: #f59e0b;">
+      <div class="tag-row">
+        <span class="tag">ローファンタジー</span>
+        <span class="tag">TOCfE</span>
+        <span class="tag">コメディ＆恋</span>
+      </div>
+      <h2>異世界ロジック商売繁盛記</h2>
+      <div class="sub">～普通の高校生むず助、ブランチとクラウドで中世の街を救って大商人になる～</div>
+      <p>魔法もチートもない中世の交易都市へ迷い込んだ高校生・むず助が、チョークと石板の「ロジックブランチ」「クラウド」で街の悩みや対立を解決！遊び回・ラブロマンス・5大伏線全回収で贈る痛快商業サクセス（第一章・完）。</p>
+      <div class="card-footer">
+        <span class="meta">全50話 ／ 約8.4万字</span>
+        <span class="cta">読む →</span>
+      </div>
+    </a>
+
+    <a class="card" href="./kenja-door/" style="--card-accent: #38bdf8;">
+      <div class="tag-row">
+        <span class="tag">異世界往来</span>
+        <span class="tag">レベルアップ無双</span>
+        <span class="tag">二世界</span>
+      </div>
+      <h2>物置の扉から大賢者の家へ</h2>
+      <div class="sub">～いじめられっ子だった俺、最強魔境でレベルアップして外見も人生も二世界で無双する～</div>
+      <p>祖父から受け継いだ家の物置で異世界への扉を見つけた少年・蒼真。大賢者の遺産と最強魔境でのレベルアップで外見も実力も劇的に覚醒し、現実世界と異世界の両方で大切な人々を守り抜く王道爽快ファンタジー。</p>
+      <div class="card-footer">
+        <span class="meta">全40話 ／ 約8.5万字</span>
+        <span class="cta">読む →</span>
+      </div>
+    </a>
+
+    <a class="card" href="./analysis/" style="--card-accent: #34d399;">
+      <div class="tag-row">
+        <span class="tag">計算物語学</span>
+        <span class="tag">オントロジー</span>
+        <span class="tag">可視化</span>
+      </div>
+      <h2>人気10作品 物語＆キャラ分析ダッシュボード</h2>
+      <div class="sub">全4,905話・約3,720万文字の多層構造解析</div>
+      <p>8大オントロジー構成比、Reagan感情アーク、Boydナラティブ・アーク、10区間ストーリー展開マトリクス、主要キャラクター関係ネットワークをインタラクティブに探索できる分析ツール。</p>
+      <div class="card-footer">
+        <span class="meta">10作品 ／ 6フレームワーク</span>
+        <span class="cta">開く →</span>
+      </div>
+    </a>
+  </div>
+</main>
+
+<footer>
+  Hosted on GitHub Pages — aeg.github.io/my-novel
+</footer>
+</body>
+</html>
