@@ -45,9 +45,10 @@
   }
   header h1 {
     margin: 0 0 10px 0;
-    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    font-size: clamp(1.5rem, 4.2vw, 2.3rem);
     font-family: "Hiragino Mincho ProN", "Yu Mincho", "IPAexMincho", serif;
     letter-spacing: 0.04em;
+    text-wrap: balance;
   }
   header p {
     margin: 0 auto;
@@ -137,6 +138,30 @@
     font-weight: 700;
     color: var(--card-accent, var(--accent2));
   }
+  .cta-group {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .cta-btn {
+    display: inline-block;
+    padding: 7px 14px;
+    border-radius: 8px;
+    font-size: 0.84rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: opacity 0.15s;
+  }
+  .cta-btn.primary {
+    background: var(--accent1);
+    color: #0f172a;
+  }
+  .cta-btn.secondary {
+    background: rgba(245, 158, 11, 0.14);
+    border: 1px solid rgba(245, 158, 11, 0.45);
+    color: var(--accent1);
+  }
+  .cta-btn:hover { opacity: 0.86; }
   footer {
     text-align: center;
     padding: 20px;
@@ -155,7 +180,7 @@
 
 <main>
   <div class="cards">
-    <a class="card" href="./muzusuke/" style="--card-accent: #f59e0b;">
+    <div class="card" style="--card-accent: #f59e0b;">
       <div class="tag-row">
         <span class="tag">ローファンタジー</span>
         <span class="tag">TOCfE</span>
@@ -165,10 +190,13 @@
       <div class="sub">～普通の高校生むず助、ブランチとクラウドで中世の街を救って大商人になる～</div>
       <p>魔法もチートもない中世の交易都市へ迷い込んだ高校生・むず助が、チョークと石板の「ロジックブランチ」「クラウド」で街の悩みや対立を解決！遊び回・ラブロマンス・5大伏線全回収で贈る痛快商業サクセス（第一章・完）。</p>
       <div class="card-footer">
-        <span class="meta">全55話 ／ 約13.5万字</span>
-        <span class="cta">読む →</span>
+        <span class="meta">全55話 ／ 約14.3万字</span>
+        <div class="cta-group">
+          <a class="cta-btn secondary" href="./muzusuke/#ep01">最初から読む</a>
+          <a class="cta-btn primary" href="./muzusuke/">続きから読む →</a>
+        </div>
       </div>
-    </a>
+    </div>
   </div>
 </main>
 
