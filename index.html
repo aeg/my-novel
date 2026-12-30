@@ -63,7 +63,7 @@
   }
   .cards {
     display: grid;
-    grid-template-columns: minmax(280px, 560px);
+    grid-template-columns: repeat(auto-fit, minmax(300px, 460px));
     justify-content: center;
     gap: 22px;
   }
@@ -153,13 +153,13 @@
     transition: opacity 0.15s;
   }
   .cta-btn.primary {
-    background: var(--accent1);
+    background: var(--card-accent, var(--accent1));
     color: #0f172a;
   }
   .cta-btn.secondary {
-    background: rgba(245, 158, 11, 0.14);
-    border: 1px solid rgba(245, 158, 11, 0.45);
-    color: var(--accent1);
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid var(--card-accent, var(--accent1));
+    color: var(--card-accent, var(--accent1));
   }
   .cta-btn:hover { opacity: 0.86; }
   footer {
@@ -174,26 +174,44 @@
 <body>
 <header>
   <span class="eyebrow">MY-NOVEL LIBRARY</span>
-  <h1>オリジナル小説ライブラリ</h1>
-  <p>TOCfE（ロジックブランチ＆クラウド）をテーマに執筆した異世界ローファンタジー小説を公開しています。</p>
+  <h1>異世界ロジック商売繁盛記</h1>
+  <p>TOCfE（ロジックブランチ＆クラウド）× EQ（感情知能）をテーマに執筆した異世界ローファンタジー小説シリーズを公開しています。</p>
 </header>
 
 <main>
   <div class="cards">
     <div class="card" style="--card-accent: #f59e0b;">
       <div class="tag-row">
-        <span class="tag">ローファンタジー</span>
+        <span class="tag">第一章</span>
         <span class="tag">TOCfE</span>
-        <span class="tag">コメディ＆恋</span>
+        <span class="tag">ベルクハイム編</span>
       </div>
-      <h2>異世界ロジック商売繁盛記</h2>
+      <h2>異世界ロジック商売繁盛記（第一章）</h2>
       <div class="sub">～普通の高校生むず助、ブランチとクラウドで中世の街を救って大商人になる～</div>
       <p>魔法もチートもない中世の交易都市へ迷い込んだ高校生・むず助が、チョークと石板の「ロジックブランチ」「クラウド」で街の悩みや対立を解決！遊び回・ラブロマンス・5大伏線全回収で贈る痛快商業サクセス（第一章・完）。</p>
       <div class="card-footer">
-        <span class="meta">全55話 ／ 約14.7万字</span>
+        <span class="meta">第1〜55話 ／ 約14.7万字</span>
         <div class="cta-group">
           <a class="cta-btn secondary" href="./muzusuke/#ep01">最初から読む</a>
           <a class="cta-btn primary" href="./muzusuke/">続きから読む →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="--card-accent: #38bdf8;">
+      <div class="tag-row">
+        <span class="tag">第二章</span>
+        <span class="tag">EQ（感情知能）× TOCfE</span>
+        <span class="tag">王都ソラリス編</span>
+      </div>
+      <h2>異世界ロジック商売繁盛記（第二章）</h2>
+      <div class="sub">～ロジックだけでは動かない『感情の壁』を、EQとクラウドで突破せよ！～</div>
+      <p>ベルクハイムを救ったむず助が次に挑むのは、王都《ソラリス》の三大ギルド対立！だが完璧なクラウドを描いても人は動かない——EQ（感情知能）の達人・カインといがみ合いながらも最強バディへ成長し、感情と論理の両輪で王都最大の危機を突破する（第二章・完）。</p>
+      <div class="card-footer">
+        <span class="meta">第56〜105話 ／ 約15.0万字</span>
+        <div class="cta-group">
+          <a class="cta-btn secondary" href="./muzusuke-ch2/#ep56">第56話から読む</a>
+          <a class="cta-btn primary" href="./muzusuke-ch2/">続きから読む →</a>
         </div>
       </div>
     </div>
